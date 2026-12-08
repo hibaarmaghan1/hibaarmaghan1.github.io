@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hiba Armaghan</title>
+<meta name="description" content="Hiba Armaghan, computer science student researcher at Creighton University: AI agents, computer vision, social robots and misinformation networks.">
+<link rel="icon" type="image/svg+xml" href="a/hibiscus.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:light-dark(#f6f2ea,#1a1e1d);--ink:light-dark(#23302b,#ebe7dc);--mute:light-dark(#5b6460,#a8b0aa);--cob:light-dark(#3f4b50,#b9c9c1);--cobd:light-dark(#2a3336,#d7e2dc);--coral:light-dark(#7a6a4c,#d2c29c);--pale:light-dark(#e3e9e2,#242a28);--line:light-dark(#d6ddd4,#333b38);--band:light-dark(#737b78,#2b3331);--cream:#f7f3ea;--card:transparent;--card2:light-dark(#f6faf5,#202523);--page:light-dark(#c9d4cd,#121614);--sand:light-dark(#c9a96a,#d2b77d)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3vw,38px)}h3{font-size:22px}
+a{color:var(--cob)}img{max-width:100%;display:block}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.mute{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.pg{display:none}.pg.on{display:block}
+a.ln,.r .meta a{color:#2f6f8f;font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+
+a.ln:hover,a.ln:focus-visible{color:var(--ink);text-decoration-thickness:2.5px}
+
+.jobs{display:grid;gap:26px}
+.job{display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;align-items:start}
+.lg{width:56px;height:56px;border-radius:14px;object-fit:cover;border:1px solid var(--line);margin-top:4px;background:#fff}
+.job h3{font-size:20px;margin:0 0 4px}
+.job .org{color:var(--mute);font-size:15px}.job .org b{color:var(--coral);font-weight:600}.job .org span{white-space:nowrap}
+.job ul{margin:8px 0 0;padding-left:18px}.job li{margin:3px 0}
+.tools{margin-top:36px}.tools h3{font-size:20px;margin-bottom:10px}
+@media(max-width:520px){.job{grid-template-columns:44px minmax(0,1fr);gap:14px}.lg{width:44px;height:44px;font-size:14px;border-radius:11px}}
+body{background:var(--page)}
+.shell{max-width:1320px;margin:40px auto;padding:0 max(2vw,16px);grid-template-columns:330px minmax(0,1fr)!important;gap:28px;background:none!important;align-items:start}
+.side{background:var(--card2)!important;border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 30px rgba(40,50,45,.12);top:24px!important;height:auto!important;padding:40px 28px!important}
+.me{width:170px!important;aspect-ratio:1;border-radius:20px!important;border:0!important;margin-bottom:22px}
+.side h1{font-size:28px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:8px}
+.side h1 .hibs{width:22px;height:22px}
+.pill{background:var(--pale);border-radius:12px;padding:10px 16px;font-size:14px;line-height:1.5;margin:14px 0 0;color:var(--ink)}
+.side hr{width:100%;border:0;border-top:1px solid var(--line);margin:26px 0 18px}
+.crow{display:flex;gap:14px;align-items:center;width:100%;text-align:left;padding:8px 0}
+.crow .ic{width:46px;height:46px;flex:none;border-radius:12px;background:var(--pale);display:grid;place-items:center;color:var(--coral);font-size:18px}
+.crow small{display:block;font-size:13px;color:var(--mute)}
+.crow a,.crow span{color:var(--ink);text-decoration:none;overflow-wrap:anywhere;font-size:15px}
+.soc{display:flex;gap:14px;justify-content:center;margin-top:20px}
+.soc a{width:52px;height:52px;border-radius:50%;background:#3f4b50;color:var(--cream);display:grid;place-items:center;font-size:21px;text-decoration:none;transition:background .15s,transform .15s}
+.soc{align-items:center}.soc a:hover,.soc a:focus-visible{background:#1f2624;color:var(--cream);transform:translateY(-2px)}
+main{background:var(--card2);border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 30px rgba(40,50,45,.12);position:relative;overflow:hidden}
+main .band{min-height:0!important;padding-top:40px!important}
+.tabs{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 26px;padding:16px 30px;background:var(--pale);border-bottom-left-radius:20px;margin-left:auto;width:fit-content;max-width:100%}
+.tabs a{color:var(--ink);text-decoration:none;font-weight:500;padding:6px 0}
+.tabs a:hover{color:var(--coral)}.tabs a.cur{color:var(--coral);font-weight:700}
+main h2{position:relative;padding-bottom:16px}
+main h2::after{content:"";position:absolute;left:0;bottom:0;width:44px;height:5px;border-radius:3px;background:var(--sand)}
+.sec-head{align-items:start}
+.nh{font-size:24px;margin:34px 0 16px}
+.intro{margin-top:28px;grid-template-columns:minmax(0,1fr)!important}.intro .facts{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:520px){.intro .facts{grid-template-columns:minmax(0,1fr)}}.intro p{margin:0 0 14px;font-size:17px}
+.hibs.big{width:.8em;height:.8em;vertical-align:-.05em;transform:rotate(-12deg)}
+.news{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.news li{padding:10px 0;border-bottom:1px solid var(--line)}.news b{color:var(--coral);white-space:nowrap}
+.nut{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.nut a{display:flex;gap:16px;padding:20px;border-radius:16px;background:var(--pale);color:var(--ink);text-decoration:none;transition:transform .15s}
+.nut a:hover,.nut a:focus-visible{transform:translateY(-2px);outline:2px solid var(--sand)}
+.nut i{font-size:26px;color:var(--coral);margin-top:2px;width:30px;flex:none}
+.nut b{display:block;font-family:"Space Grotesk",sans-serif;font-size:18px;line-height:1.2;margin-bottom:6px}
+.nut span{font-size:15px;color:var(--mute)}
+@media(max-width:700px){.nut{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.shell{grid-template-columns:minmax(0,1fr)!important;margin:16px auto}.side{position:static!important}.tabs{width:100%;justify-content:flex-start;border-radius:0;padding:12px 18px;gap:4px 18px}}
+main .band{min-height:calc(100vh - 140px)}
+
+.r{border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;padding:28px 0!important}
+.r:last-child{border-bottom:0!important}
+.card{border:0!important;border-radius:0!important}
+.card img{border:1px solid var(--line)!important;border-radius:10px}
+.card .txt{padding:16px 0 8px!important}
+.svc>div.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.wtxt p{margin:0 0 10px}
+.ph{display:grid;grid-template-columns:1.6fr 1fr;gap:10px}.ph.one{grid-template-columns:1fr}
+.ph img{width:100%;height:220px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}.ph.one img{height:auto}
+@media(max-width:760px){.svc>div.wide{grid-template-columns:minmax(0,1fr)}}
+.svc>div{border:0!important;border-left:3px solid var(--line)!important;border-radius:0!important;padding:4px 0 4px 18px!important}
+.facts{border-radius:10px}
+.chips span{background:transparent!important}
+.cta .wrap{background:transparent!important;color:var(--ink)!important;padding:0!important}
+.contact a{background:var(--pale)!important;color:var(--ink)!important}
+.contact a:hover,.contact a:focus-visible{outline:2px solid var(--cob)!important}
+.paper{background:transparent!important}
+
+.svc{display:block!important;position:relative;margin-left:10px;border-left:2px solid var(--line)}
+.svc>div{position:relative;border-left:0!important;padding:0 0 34px 34px!important;max-width:880px}
+.svc>div:last-child{padding-bottom:4px!important}
+.svc>div::before{content:"";position:absolute;left:-10px;top:5px;width:18px;height:18px;border-radius:50%;background:var(--card2);border:4px solid var(--sand);box-sizing:border-box}
+.svc>div:first-child::before{background:var(--sand)}
+.svc i{display:none}
+.svc h3{margin-top:0!important}
+.svc .when{font-weight:600;color:var(--coral)!important;margin:2px 0 6px}
+.svc>div.wide{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:760px){.svc>div{padding-left:24px!important}}
+
+#awards .svc{border-left:0!important;margin-left:0!important}
+#awards .svc::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--line)}
+#awards .svc>div{width:50%;padding:0 40px 34px 0!important;text-align:right;max-width:none;display:block!important}
+#awards .svc>div:nth-child(even){margin-left:50%;padding:0 0 34px 40px!important;text-align:left}
+#awards .svc>div::before{left:auto;right:-9px}
+#awards .svc>div:nth-child(even)::before{left:-9px;right:auto}
+#awards .ph{margin-top:12px}
+@media(max-width:760px){#awards .svc::before{left:10px}#awards .svc>div,#awards .svc>div:nth-child(even){width:auto;margin-left:0;padding:0 0 30px 36px!important;text-align:left}#awards .svc>div::before,#awards .svc>div:nth-child(even)::before{left:1px;right:auto}}
+#service .svc{border-left:0!important;margin-left:0!important}
+#service .svc::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--line)}
+#service .svc>div{width:50%;padding:0 40px 34px 0!important;text-align:right;max-width:none;display:block!important}
+#service .svc>div:nth-child(even){margin-left:50%;padding:0 0 34px 40px!important;text-align:left}
+#service .svc>div::before{left:auto;right:-9px}
+#service .svc>div:nth-child(even)::before{left:-9px;right:auto}
+#service .ph{margin-top:12px}
+@media(max-width:760px){#service .svc::before{left:10px}#service .svc>div,#service .svc>div:nth-child(even){width:auto;margin-left:0;padding:0 0 30px 36px!important;text-align:left}#service .svc>div::before,#service .svc>div:nth-child(even)::before{left:1px;right:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--band);box-shadow:0 2px 6px rgba(0,0,0,.12)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding:12px max(5vw,16px)}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:20px;margin-right:auto;color:var(--cream);display:inline-flex;align-items:center;gap:6px}
+.hibs{width:18px;height:18px;transform:rotate(-12deg)}
+nav a{color:var(--cream);text-decoration:none;font-weight:500;font-size:16px;padding:8px 0}
+nav a:hover,nav a:focus-visible{color:#1f2624}
+</style>
+
+
+<style>
+.shell{display:grid;grid-template-columns:300px minmax(0,1fr);background:linear-gradient(90deg,var(--pale) 0 300px,transparent 300px)}
+.side{background:var(--pale);padding:48px 24px;text-align:center;position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto;display:flex;flex-direction:column;align-items:center}
+.me{width:min(220px,70%);aspect-ratio:1;border-radius:50%;object-fit:cover;border:8px solid var(--bg);margin-bottom:24px}
+.side h1{font-size:34px}
+.side .icons{justify-content:center}
+main .wrap{max-width:1000px;margin:0}
+main .band{padding:clamp(32px,4vw,56px) clamp(16px,4vw,56px)}
+.hero h2{margin-bottom:18px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 36px;align-items:start}
+@media(max-width:860px){.shell{grid-template-columns:minmax(0,1fr);background:none}.side{position:static;height:auto;padding:36px 16px}.me{width:180px}}
+.nw{white-space:nowrap}
+.hib{width:.8em;height:.8em;vertical-align:-.08em;margin-left:.12em;transform:rotate(-12deg)}
+.hero p.lead{font-size:18px;max-width:38em;margin:0}
+.sub{font-size:18px;color:var(--mute);margin:10px 0 0;line-height:1.5}
+.icons{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.icons a{width:48px;height:48px;border-radius:50%;background:#3f4b50;color:var(--cream);display:grid;place-items:center;font-size:24px;text-decoration:none;transition:transform .15s,background .15s}
+.icons a:hover,.icons a:focus-visible{background:#2a3336;transform:translateY(-2px);outline:2px solid var(--coral);outline-offset:2px}
+.icons a span{font:700 18px Inter,sans-serif}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.facts div{background:var(--card);padding:14px 16px}
+.facts strong{display:block;font:700 26px/1.1 "Space Grotesk",sans-serif;color:var(--cob)}
+.facts span{font-size:14px;color:var(--mute)}
+.net{position:relative;height:clamp(300px,34vw,420px);margin-top:20px;background:var(--band);border-radius:18px;overflow:hidden}
+.net svg{position:absolute;inset:0;width:100%;height:100%}
+.net .hub{cursor:pointer;outline:none}.net .hub .halo{transition:r .2s,fill-opacity .2s}.net .hub:hover .halo,.net .hub:focus-visible .halo{r:26px;fill-opacity:.4}.net .hub:hover text,.net .hub:focus-visible text{text-decoration:underline}.net .hub:focus-visible .hit{stroke:#fff;stroke-width:2;stroke-dasharray:4 4}
+.flash{animation:flash 1.6s ease-out}@keyframes flash{0%{box-shadow:0 0 0 0 var(--coral)}30%{box-shadow:0 0 0 6px var(--coral)}100%{box-shadow:0 0 0 0 transparent}}
+.net svg text{font:600 14px Inter,sans-serif;fill:#fff;paint-order:stroke;stroke:var(--band);stroke-width:5px}
+@media(max-width:760px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="shell">
+<aside class="side" id="top">
+ <img class="me" src="a/photo.jpg" alt="Hiba Armaghan">
+ <h1>Hiba Armaghan <svg class="hibs" viewBox="-50 -50 100 100" aria-hidden="true"><g id="pt"><path d="M0 -4C-14 -16 -22 -38 -8 -46C0 -50 8 -48 13 -42C22 -32 14 -14 0 -4Z" fill="#d9536a"/><path d="M0 -4C-6 -18 -6 -34 0 -44" stroke="#a8324a" stroke-width="2" fill="none" opacity=".6"/></g><use href="#pt" transform="rotate(72)"/><use href="#pt" transform="rotate(144)"/><use href="#pt" transform="rotate(216)"/><use href="#pt" transform="rotate(288)"/><circle r="9" fill="#8e2236"/><path d="M0 0L18 -20" stroke="#f2d27a" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="-20" r="4" fill="#f2c14e"/></svg></h1>
+ <p class="pill">Undergraduate Student<br>Computer Science, Creighton University</p>
+ <hr>
+ <div class="crow"><span class="ic"><i class="fa-regular fa-envelope"></i></span><div><small>Email</small><a href="mailto:armaghanhiba@gmail.com">armaghanhiba@gmail.com</a></div></div>
+ <div class="crow"><span class="ic"><i class="fa-solid fa-graduation-cap"></i></span><div><small>Graduating</small><span>May 2027 · B.S. Computer Science</span></div></div>
+ <div class="crow"><span class="ic"><i class="fa-solid fa-location-dot"></i></span><div><small>Location</small><span>Omaha, Nebraska</span></div></div>
+ <div class="soc">
+  <a href="mailto:armaghanhiba@gmail.com" aria-label="Email" title="armaghanhiba@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+  <a href="https://www.linkedin.com/in/hibaarmaghan" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+  <a href="https://github.com/hibaarmaghan1" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+  <a href="a/Hiba_Armaghan_Resume.pdf" aria-label="Resume" title="Resume"><i class="fa-solid fa-file-lines"></i></a>
+ </div>
+</aside>
+<main>
+<div class="tabs"><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Work</a><a href="#service">Service</a><a href="#awards">Awards</a></div>
+<header class="band hero pg" id="about"><div class="wrap">
+ <h2>Hi, I'm Hiba <svg class="hibs big" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#pt"/><use href="#pt" transform="rotate(72)"/><use href="#pt" transform="rotate(144)"/><use href="#pt" transform="rotate(216)"/><use href="#pt" transform="rotate(288)"/><circle r="9" fill="#8e2236"/><path d="M0 0L18 -20" stroke="#f2d27a" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="-20" r="4" fill="#f2c14e"/></svg></h2>
+ <div class="net"><svg id="g" role="img" aria-label="Network graph of research areas around a photo of Hiba"></svg></div>
+ <p class="mute" style="font-size:14px;margin:10px 0 0;text-align:center">Click any area in the network to open its project.</p>
+ <div class="top intro">
+  <div>
+   <p>I'm a senior at <a class="ln" href="https://www.creighton.edu/">Creighton University</a> in Omaha, studying <a class="ln" href="https://catalog.creighton.edu/undergraduate/arts-sciences/csdj/computer-science/">Computer Science</a> with a minor in <a class="ln" href="https://catalog.creighton.edu/undergraduate/arts-sciences/data-science/">Data Science</a>, and I'm finishing my degree in three years, in May 2027. At Creighton, I'm a <b>Matteo Ricci Scholar</b> and received the <b>Provost's Scholar Award</b>.</p>
+   <p>My research sits where AI meets people. I've built language-model agents that help nursing students practice difficult conversations, co-authored an <b>IEEE paper</b> on deep learning for detecting cochlear hair cells, and I'm now testing whether a humanoid robot reads faces fairly under real-world conditions, funded by a <b>Dean's STEM Research Scholarship</b>. I'm also studying how misinformation spreads through social networks. Across all of it, I care about one question: does this system work reliably for everyone, not just on average?</p>
+   <p>Professionally, I've worked in DevOps, data analytics and IT at Interpublic Group and Omnicom, building dashboards and testing systems used by agencies around the world. Outside of class, I'm a Resident Advisor, I served as a Peer Leader for new students, I did weekly service at the Heart Ministry Center through the Cortina community, and I was named <b>Woman of the Year</b> by my Alpha Kappa Psi chapter.</p>
+  </div>
+  <div class="facts">
+   <div><strong>Dean's List</strong><span>Every semester</span></div>
+   <div><strong>IEEE</strong><span>Peer-reviewed paper, 2026</span></div>
+   <div><strong>SDSS</strong><span>First-author talk, ASA 2026</span></div>
+  </div>
+ </div>
+ <h3 class="nh">In a nutshell: what I'm working on</h3>
+ <div class="nut">
+  <a href="#research" data-go="p-robot"><i class="fa-solid fa-robot"></i><div><b>How robots read faces</b><span>Testing whether a humanoid robot misreads emotions under real-world conditions.</span></div></a>
+  <a href="#research" data-go="p-misinfo"><i class="fa-solid fa-diagram-project"></i><div><b>Misinformation networks</b><span>Modeling how claims spread and where bot accounts sit, with ORA.</span></div></a>
+  <a href="#research" data-go="p-rag"><i class="fa-solid fa-comments"></i><div><b>AI agents for nursing education</b><span>A GPT-4 patient that helps nursing students practice delivering bad news.</span></div></a>
+  <a href="#research" data-go="p-yolo"><i class="fa-solid fa-microscope"></i><div><b>Computer vision for hearing research</b><span>Deep learning that detects cochlear hair cells, published at IEEE.</span></div></a>
+ </div>
+</div></header>
+
+<style>
+.dark{background:transparent;color:var(--ink)}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:32px}
+.sec-head p{max-width:34em;margin:0}
+.res{display:grid;gap:20px}
+.r{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:18px;padding:clamp(18px,2.6vw,32px)}
+.r:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+.r:nth-child(even) figure{order:-1}
+.r .tag{font-size:14px;font-weight:600;color:var(--coral)}
+.r h3{margin:6px 0 10px;font-size:clamp(22px,2.4vw,28px)}
+.r p{margin:0 0 12px}
+.r .meta{font-size:14px;color:var(--mute)}.lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.lk a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--cob);color:var(--cob);font-weight:600;text-decoration:none;font-size:14px}.lk a:hover,.lk a:focus-visible{background:var(--cob);color:var(--bg)}.r .meta strong{color:var(--ink)}
+.r figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.r figure img{border-radius:12px;border:1px solid var(--line);width:100%;max-height:330px;object-fit:cover;background:#fff}
+.r figcaption{font-size:13px;color:var(--mute)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;align-items:start}.duo>div{display:flex;flex-direction:column;gap:6px}
+.r figure img.tall{max-height:440px;aspect-ratio:3/4;object-position:center 20%}
+.r figure img.poster{object-fit:contain;max-height:none}
+.duo.stack2{grid-template-columns:minmax(0,1fr)}
+.duo.stack2 img:not(.poster){max-height:220px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 24px;margin:14px 0}
+.stats div{white-space:nowrap}.stats b{font:700 24px "Space Grotesk",sans-serif;color:var(--cob);margin-right:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--pale);border:1px solid var(--line)}
+@media(max-width:1060px){.r,.r:nth-child(even){grid-template-columns:minmax(0,1fr)}.r:nth-child(even) figure{order:0}}
+</style>
+<section class="band dark pg" id="research"><div class="wrap">
+ <div class="sec-head"><h2>Research</h2><p>All four projects are advised by Dr. Steven Fernandes at Creighton, except where noted.</p></div>
+ <div class="res" id="resList"></div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:var(--card)}
+.card img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.card .txt{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:22px}.card p{margin:0}
+.card .role{font-size:14px;color:var(--mute)}
+.card ul{margin:0;padding-left:18px}.card li{margin:3px 0}
+.paper{background:var(--pale);border:0}
+.paper .big{display:flex;flex-wrap:wrap;gap:8px 28px;padding:24px 22px 0}
+.paper .big div{font-size:14px;color:var(--mute);max-width:12em}
+.paper .big b{display:block;font:700 30px "Space Grotesk",sans-serif;color:var(--coral)}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pg" id="projects"><div class="wrap">
+ <div class="sec-head"><h2>Software and writing</h2><p class="mute">Team projects built with real engineering process: Jira epics, code review and CI on every pull request.</p></div>
+ <div class="grid" id="projList"></div>
+</div></section>
+
+<style>
+.alt{background:transparent}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.svc>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.svc i{font-size:22px;color:var(--cob)}
+.svc h3{font-size:19px;margin:10px 0 4px}.svc p{margin:0}.svc .when{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}}
+.exp{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 24px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--cob)}
+.tl .when{font-size:14px;color:var(--mute);white-space:nowrap}
+.tl h3{font-size:20px;margin:2px 0 6px}.tl p{margin:0}
+.side h3{font-size:20px;margin:0 0 10px}
+.side ul{margin:0 0 28px;padding-left:18px}.side li{margin:6px 0}
+@media(max-width:760px){.exp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pg" id="experience"><div class="wrap">
+ <div class="sec-head"><h2>Work experience</h2></div>
+ <div class="jobs" id="tl"></div>
+</div></section>
+
+<section class="band pg" id="service"><div class="wrap">
+ <div class="sec-head"><h2>Service and leadership</h2></div>
+ <div class="svc">
+  <div><i class="fa-solid fa-chart-line"></i><h3>Community Analytics Consulting (CAC) Team</h3><div class="when">Creighton University · Sep 2026 – present</div><p>Manage team finances and build data-driven fund allocation models; apply predictive analytics and forecasting to resource allocation analysis for Boys Town and United Way; help run hands-on technical workshops.</p></div>
+  <div><i class="fa-solid fa-house-user"></i><h3>Resident Advisor</h3><div class="when"><a class="ln" href="https://www.creighton.edu/join-residential-life-team">Creighton University Campus Living</a> · Aug 2026 – present</div><p>Mentor and first point of contact for first-year students.</p><div class="ph one"><a href="a/ra.jpg"><img src="a/ra.jpg" alt="Hiba with the Creighton Resident Advisor team" loading="lazy"></a></div></div>
+  <div><i class="fa-solid fa-people-group"></i><h3>Peer Leader, New Student Orientation</h3><div class="when">Creighton University · Aug 2025 – May 2026</div><p>Welcomed Creighton's largest incoming class of 1,250 students during Welcome Week, mentored a <a class="ln" href="https://www.creighton.edu/academics/student-success/academic-advising">Ratio Studiorum Program (RSP)</a> group with an advisor and decurion, helped new students with course registration and academic tools, and planned an orientation event for first-year students.</p></div>
+  <div class="wide"><div class="wtxt"><i class="fa-solid fa-hand-holding-heart"></i><h3><a class="ln" href="https://www.creighton.edu/student-experience/housing/living-learning-communities">Cortina Living-Learning Community</a></h3><div class="when">Creighton University · Sophomore year</div><p>A sophomore community built around service, faith and living together, named after Fr. Jon Cortina, SJ, an engineer who practiced "liberation engineering" by building homes and bridges in El Salvador. Its engineering roots are what drew me to it.</p><p>I did weekly service at the <a class="ln" href="https://www.heartministrycenter.org/">Heart Ministry Center</a> in Omaha, which supports families through food, healthcare and job programs.</p></div><div class="ph"><a href="a/cortina2.jpg"><img src="a/cortina2.jpg" alt="Cortina members volunteering at the Heart Ministry Center food pantry" loading="lazy"></a><a href="a/cortina1.jpg"><img src="a/cortina1.jpg" alt="Hiba with Cortina community members" loading="lazy"></a></div></div>
+  <div><i class="fa-solid fa-code"></i><h3>Founder, Web Development Committee; Resume &amp; Interview Executive</h3><div class="when"><a class="ln" href="https://akpsi.org/">Alpha Kappa Psi</a>, Delta Pi Chapter · Jan 2025 – present</div><p>Proposed the committee, won a unanimous vote and built the chapter's website; reviewed 100+ resumes and led weekly workshops.</p></div>
+  <div><i class="fa-solid fa-earth-asia"></i><h3>Volunteer, <a class="ln" href="https://www.unicef.org/">UNICEF</a></h3><div class="when">COVID-19 response</div><p>Supported COVID-19 prevention and risk mitigation efforts, ran community outreach and training sessions to raise awareness, and promoted health and safety practices through direct engagement with communities.</p></div>
+ </div>
+</div></section>
+
+<section class="band alt pg" id="awards"><div class="wrap">
+ <div class="sec-head"><h2>Awards and funding</h2></div>
+ <div class="svc">
+  <div><i class="fa-solid fa-crown"></i><h3>Woman of the Year</h3><div class="when"><a class="ln" href="https://akpsi.org/">Alpha Kappa Psi</a>, Delta Pi Chapter · 2026</div><p>Recognized by my chapter.</p></div>
+  <div><i class="fa-solid fa-award"></i><h3>Dean's STEM Research Scholarship</h3><div class="when">2026 · One of seven recipients</div><p>$4,000 scholarship plus $1,500 in supply funding for the Seeing Red robot study.</p></div>
+  <div><i class="fa-solid fa-flask"></i><h3>Magis! Investigatio Research Award (MIRA)</h3><div class="when">2025 – 2026</div><p>Funded the nursing RAG agents project with the College of Nursing.</p></div>
+  <div><i class="fa-solid fa-graduation-cap"></i><h3>Dean's List</h3><div class="when">2024 – 2026 · Every semester</div><p>3.70 GPA while finishing the degree in three years.</p></div>
+  <div class="wide"><div class="wtxt"><i class="fa-solid fa-certificate"></i><h3>Provost's Scholar Award</h3><div class="when">Creighton University · First semester</div><p>Presented by the Office of the Provost and Student Success for maintaining a GPA of 3.85 or higher in my first semester at Creighton.</p></div><div class="ph one"><a href="a/cert.jpg"><img src="a/cert.jpg" alt="Provost's Scholar Award certificate" loading="lazy"></a></div></div>
+  <div><i class="fa-solid fa-star"></i><h3>Matteo Ricci Scholar</h3><div class="when">Creighton University</div><p>$26,000 scholarship.</p></div>
+ </div>
+</div></section>
+
+<style>
+.cta{background:transparent}.cta .wrap{background:var(--band);color:var(--cream);border-radius:18px;padding:clamp(24px,3vw,40px)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.cta p{margin:14px 0 0;font-size:18px;max-width:34em}
+.contact{display:grid;gap:10px}
+.contact a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;min-height:52px;align-items:center;padding:10px 18px;border-radius:12px;background:rgba(255,255,255,.12);color:var(--cream);text-decoration:none}
+.contact a:hover,.contact a:focus-visible{background:rgba(255,255,255,.22);outline:2px solid #fff}
+.contact span{font-size:14px;opacity:.85}
+.contact b{overflow-wrap:anywhere;font-weight:600}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:760px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><div class="wrap"><span>© 2026 Hiba Armaghan</span><a href="#top">Back to top</a></div></footer>
+</main>
+</div>
+
+<script>
+{
+const R=[
+ {id:"p-robot",tag:"Independent research · In progress",t:"Seeing Red: how real-world conditions change a robot's reading of faces",
+  p:"Facial expression models are trained on clear, eye-level photos, but robots look up from low heights, move and work in changing light. I'm testing a pretrained model digitally and then on the AiNex humanoid robot across lighting, distance, angle, motion and occlusion, and measuring whether accuracy gaps between demographic groups widen as conditions worsen.",
+  s:[["1 of 7","Dean's STEM scholars"],["NCUR","presenting 2027"]],
+  m:"Oct 2026 to present. $4,000 scholarship plus $1,500 in supply funding.",
+  c:["Python","ROS","MediaPipe","OpenCV","Fairness evaluation"],img:"a/ainex.png",cap:"AiNex, the 41 cm humanoid robot used in the study."},
+ {id:"p-misinfo",tag:"Data and networks · In progress",t:"Misinformation and claim-spread tracker",
+  p:"A normalized MySQL database that follows a claim from first post to reshares to fact-check, built with Sydney Whitemiller for Database Design and Security (Dr. Samer Al-Khateeb). I'm now extending it on my own with ORA, the network analysis toolkit from Carnegie Mellon's CASOS center, to map account-to-account sharing and see where bot-flagged accounts sit.",
+  s:[["3,310","timestamped shares"],["150","accounts, 51 bot-flagged"]],
+  m:"Fall 2026. Synthetic data only, so patterns reflect how the data was generated.",
+  c:["MySQL","Relational design","SQL analytics","ORA"],img:null},
+ {id:"p-rag",tag:"First author · SDSS 2026",t:"RAG agents for difficult conversations in nursing education",
+  p:"A GPT-4 chatbot that plays a patient receiving bad news. It retrieves scenario context from a vector database before every reply so it stays in character, then gives students rubric-based feedback. I led the technical build, deployed it in Canvas for 82 students and analyzed the mixed-methods pilot.",
+  s:[["93.2%","rated the feedback valuable"],["88.6%","felt better prepared"]],
+  m:'<strong>H. Armaghan</strong>, R. Malander, L. Iverson, T. Oliver, A. Kirkpatrick and S. Fernandes. First and presenting author, Symposium on Data Science and Statistics (American Statistical Association), Milwaukee 2026. Funded by MIRA.',
+  c:["GPT-4","RAG","Vector database","NLP sentiment analysis"],img:"a/rag_poster.jpg",cap:"The SDSS 2026 poster.",img2:"a/sdss.jpg",cap2:"Presenting at SDSS 2026 in Milwaukee.",tall:true},
+ {id:"p-yolo",tag:"IEEE DPH 2026 · Co-author",t:"Fine-tuning YOLO26 for cochlear hair cell detection",
+  p:"A 12-member team fine-tuned YOLO26x to count inner and outer hair cells in confocal microscopy images and compared it with three other YOLO models on 14,289 annotated cells. I preprocessed the high-resolution images in ImageJ2 and split them into 1024×1024 regions for training and inference.",
+  s:[["0.984","precision"],["0.942","mAP50"],["10×","faster than YOLOv12x"]],
+  m:'S. Fernandes, B. Borgmeier, C. Krudwig, I. Nielsen, D. Magara, S. Avila, M. Marr, A. Dhuler, A. Viereck, <strong>H. Armaghan</strong> and V. RA. Published in the 2026 11th International Digital Public Health Conference (IEEE). <span class="lk"><a href="https://ieeexplore.ieee.org/abstract/document/11650091">Paper (IEEE Xplore)</a><a href="https://github.com/ai-research-2025/DPH_2026">Code (GitHub)</a></span>',
+  c:["YOLO26","Ultralytics","ImageJ2","Python"],img:"a/cochlea_detect.jpg",cap:"YOLO26x detections of inner and outer hair cells.",img2:"a/cochlea_poster.jpg",cap2:"Team poster on GAN-generated training data from this project."}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const schema=`<svg viewBox="0 0 420 300" role="img" aria-label="Claim life cycle: claim, post, shares, fact-check" style="width:100%;height:auto;border-radius:12px;background:var(--pale)">${["Claim","Post","Shares","Fact-check"].map((n,i)=>{const x=40+i*0,y=40+i*62;return `<g><rect x="60" y="${y}" width="300" height="44" rx="10" fill="${i==2?'var(--cob)':'var(--bg)'}" stroke="var(--cob)" stroke-width="2"/><text x="210" y="${y+28}" text-anchor="middle" font-family="Inter" font-weight="600" font-size="16" fill="${i==2?'var(--bg)':'var(--ink)'}">${n}</text>${i<3?`<path d="M210 ${y+46}v14" stroke="var(--coral)" stroke-width="3"/>`:''}</g>`}).join('')}</svg>`;
+document.getElementById('resList').innerHTML=R.map(r=>`<article class="r" id="${r.id}"><div><div class="tag">${esc(r.tag)}</div><h3>${esc(r.t)}</h3><p>${esc(r.p)}</p><div class="stats">${r.s.map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('')}</div><p class="meta">${r.m}</p><div class="chips">${r.c.map(c=>`<span>${esc(c)}</span>`).join('')}</div></div><figure>${r.img2?`<div class="duo${r.tall?'':' stack2'}"><div><a href="${r.tall?r.img2:r.img}"><img class="${r.tall?'tall':''}" src="${r.tall?r.img2:r.img}" alt="${esc(r.tall?r.cap2:r.cap)}" loading="lazy"></a><figcaption>${esc(r.tall?r.cap2:r.cap)}</figcaption></div><div><a href="${r.tall?r.img:r.img2}" title="Open full size"><img class="poster" src="${r.tall?r.img:r.img2}" alt="${esc(r.tall?r.cap:r.cap2)}" loading="lazy"></a><figcaption>${esc(r.tall?r.cap:r.cap2)} Click to enlarge.</figcaption></div></div>`:`${r.img?`<img src="${r.img}" alt="${esc(r.cap)}" loading="lazy">`:schema}<figcaption>${esc(r.cap||"The life cycle of a claim, one table per stage.")}</figcaption>`}</figure></article>`).join('');
+
+const P=[
+ {t:"ReNest",role:"Full-stack developer · Senior capstone with Sara Avila and Jake Lee",img:"a/renest_feed.jpg",alt:"ReNest home feed with listing cards",
+  p:"A marketplace only for verified Creighton students, built in React, TypeScript, FastAPI and PostgreSQL.",
+  l:["Built the create-listing flow, listing pages and feed cards","Built the seller-contact endpoint and an accessible reveal button","Wrote the team's contributing guide and set up CI with protected branches"]},
+ {t:"Threadome",role:"Full-stack developer · Partner: Campbell Woodbury",img:"a/thread_scan.jpg",alt:"Threadome new scan page",
+  p:"Enter the fabrics on a clothing care tag and get a 0 to 100 sustainability score and skin-health score, with the reasons behind each.",
+  l:["Built the Spring Boot scoring engine and its written breakdown","Built the New Scan form with live 100% validation and tests","JUnit, Vitest and GitHub Actions on every pull request"]},
+ {url:"https://akpsi-delta-pi.github.io/website/",t:"Alpha Kappa Psi chapter website",role:"Founder, Web Development Committee · Sole developer",img:"a/akpsi_home.jpg",alt:"Alpha Kappa Psi chapter homepage",
+  p:"Pitched a new committee, won a unanimous vote, then took the site from a Figma prototype to a deployed React app.",
+  l:["819 member profiles driven from an editable Google Sheet","Automated deploys to GitHub Pages","A no-code guide so future officers can keep it running"]}
+];
+document.getElementById('projList').innerHTML=P.map((c,i)=>`<article class="card"${i==0?' id="p-renest"':''}><img src="${c.img}" alt="${esc(c.alt)}" loading="lazy"><div class="txt"><h3>${esc(c.t)}</h3><div class="role">${esc(c.role)}</div><p>${esc(c.p)}</p><ul>${c.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${c.url?`<p><a class="ln" href="${c.url}">Visit the live website</a></p>`:''}</div></article>`).join('');
+
+const E=[
+ {img:"a/logo_omnicom.jpg",t:"Analyst and IT Intern",o:"Omnicom",w:"Feb 2026 – Sep 2026",l:["Continued in an analyst and IT role after Interpublic Group was acquired by Omnicom in 2025."]},
+ {img:"a/logo_ipg.jpg",t:"DevOps/Scrum Intern",o:"Interpublic Group (IPG)",w:"May 2025 – Sep 2026",l:["Built Power BI dashboards for sprint tracking, ticket metrics and unit-testing matrices (Jira), used by 50+ agencies in 44 countries.","Validated 2,000+ data test cases (18% efficiency gain) and wrote test scripts for the global Workday HCM Wave 2 rollout across APAC, LATAM and EMEA."]},
+ {img:"a/logo_apple.jpg",t:"Data Analyst",o:"Apple iJay Practicum",w:"Jan 2025 – Dec 2025",l:["Built automated Tableau and Power BI dashboards from 10 years of sales and web data, contributing to 10.8% YoY sales and 57.1% YoY profit growth."]},
+ {img:"a/logo_creighton.jpg",t:"Information Technology Intern",o:"Creighton University",w:"Sep 2024 – May 2025",l:["Supported 30+ clients weekly with technical solutions, working independently and within a team.","Documented tasks and resolutions in TeamDynamix and used Cisco Finesse and the Account Management Interface to resolve technical issues."]},
+ {img:"a/logo_ogdc.jpg",t:"Systems and Field Engineer Intern",o:"Oil and Gas Development Company Ltd., Islamabad, Pakistan",w:"Jul 2023",l:["Worked in the Engineering Systems Department analyzing the exploration, production and operation of oil and gas fields, and worked on plugs and turbines under the rig supervisor."]},
+ {img:"a/logo_cda.jpg",t:"Medical and Management Department Intern",o:"Capital Development Authority (CDA), Islamabad, Pakistan",w:"Jun 2023",l:["Observed hospital management and systems teams and learned how large medical organizations store and handle their data."]}
+];
+document.getElementById('tl').innerHTML=E.map(e=>`<article class="job"><img class="lg" src="${e.img}" alt="${esc(e.o)} logo" loading="lazy"><div><h3>${esc(e.t)}</h3><div class="org"><b>${esc(e.o)}</b> · <span>${esc(e.w)}</span></div><ul>${e.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
+
+const s=document.getElementById('g');
+const hubs=[["Language-model agents","LLM agents","p-rag"],["Computer vision","Vision","p-yolo"],["Social robots","Robots","p-robot"],["Misinformation networks","Networks","p-misinfo"],["Full-stack software","Software","p-renest"]];
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W)return;const small=W<560;
+ let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+ const cx=W/2,cy=H/2,rx=W*(small?.34:.36),ry=H*.33;
+ const hp=hubs.map((h,i)=>{const a=-Math.PI/2+i*2*Math.PI/hubs.length+.3;return {x:cx+rx*Math.cos(a),y:cy+ry*Math.sin(a),l:small?h[1]:h[0],id:h[2],full:h[0]}});
+ const leaves=[];hp.forEach((h,i)=>{const n=small?4:7;for(let k=0;k<n;k++){const a=rnd()*Math.PI*2,d=24+rnd()*(small?40:70);leaves.push({x:Math.min(W-8,Math.max(8,h.x+Math.cos(a)*d)),y:Math.min(H-8,Math.max(8,h.y+Math.sin(a)*d)),h:i})}});
+ const bg=[];for(let k=0;k<(small?30:70);k++)bg.push({x:rnd()*W,y:rnd()*H});
+ let o='<defs><clipPath id="cp"><circle cx="'+cx+'" cy="'+cy+'" r="'+(small?44:58)+'"/></clipPath></defs>';
+ bg.forEach((b,i)=>{const n=bg[(i*7+3)%bg.length];o+=`<line x1="${b.x}" y1="${b.y}" x2="${n.x}" y2="${n.y}" stroke="#fff" stroke-opacity=".07"/><circle cx="${b.x}" cy="${b.y}" r="2" fill="#fff" fill-opacity=".25"/>`});
+ leaves.forEach(l=>{const h=hp[l.h];o+=`<line x1="${h.x}" y1="${h.y}" x2="${l.x}" y2="${l.y}" stroke="#fff" stroke-opacity=".35"/>`});
+ hp.forEach((h,i)=>{const n=hp[(i+1)%hp.length];o+=`<line x1="${h.x}" y1="${h.y}" x2="${n.x}" y2="${n.y}" stroke="#fff" stroke-opacity=".25" stroke-dasharray="3 5"/><line x1="${cx}" y1="${cy}" x2="${h.x}" y2="${h.y}" stroke="#fff" stroke-width="2" stroke-opacity=".7"/>`});
+ hp.forEach((h,i)=>{const r=small?9:12;const below=h.y<cy;o+=`<a class="hub" href="#${h.id}" aria-label="Go to ${h.full}"><circle class="hit" cx="${h.x}" cy="${h.y}" r="${r+26}" fill="transparent"/>${leaves.filter(l=>l.h==i).map(l=>`<circle cx="${l.x}" cy="${l.y}" r="4" fill="#fff" fill-opacity=".85"/>`).join('')}<circle class="halo" cx="${h.x}" cy="${h.y}" r="${r+5}" fill="#fff" fill-opacity=".18"/><circle cx="${h.x}" cy="${h.y}" r="${r}" fill="${i==3?'#e2d3ad':'#f7f3ea'}"/><text x="${h.x}" y="${below?h.y-r-10:h.y+r+22}" text-anchor="middle">${h.l}</text></a>`});
+ const pr=small?44:58;o+=`<circle cx="${cx}" cy="${cy}" r="${pr+8}" fill="#fff" fill-opacity=".25"/><circle cx="${cx}" cy="${cy}" r="${pr+3}" fill="#f7f3ea"/><image href="a/photo.jpg" x="${cx-pr}" y="${cy-pr}" width="${pr*2}" height="${pr*2}" clip-path="url(#cp)" preserveAspectRatio="xMidYMid slice"/>`;
+ s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+const pages=[...document.querySelectorAll('.pg')].map(p=>p.id);
+const show=(id,scrollTo)=>{if(!pages.includes(id))id='about';document.querySelectorAll('.pg').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('.tabs a').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+id));if(!scrollTo)window.scrollTo(0,0)};
+const route=()=>show(location.hash.slice(1));
+window.addEventListener('hashchange',route);route();
+document.querySelectorAll('.nut a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.dataset.go);try{history.pushState(null,'','#research')}catch(_){}show('research',true);requestAnimationFrame(()=>{t.scrollIntoView({block:'start'});t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash')})}));
+s.addEventListener("click",e=>{const a=e.target.closest("a.hub");if(!a)return;e.preventDefault();const id=a.getAttribute("href").slice(1),t=document.getElementById(id);if(!t)return;const pg=t.closest(".pg");try{history.pushState(null,"","#"+pg.id)}catch(_){}show(pg.id,true);requestAnimationFrame(()=>t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"}));t.classList.remove("flash");void t.offsetWidth;t.classList.add("flash")});
+}
+</script>
+</body>
+</html>
